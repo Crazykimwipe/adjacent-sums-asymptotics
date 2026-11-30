@@ -1,4 +1,5 @@
 cff-version: 1.2.0
+doi: "10.5281/zenodo.24684094"
 message: "To cite this result and its reproducible proof materials, use the release below."
 title: "An asymptotic expansion for adjacent pair sums in OEIS A390446"
 authors:
