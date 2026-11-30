@@ -1,0 +1,13 @@
+{
+  "title": "An asymptotic expansion for adjacent pair sums in OEIS A390446",
+  "description": "A proof of an asymptotic expansion for OEIS A390446 relative to the distinct partition function, with an independent finite verifier.",
+  "creators": [
+    {
+      "name": "Crazykimwipe"
+    }
+  ],
+  "version": "1.0.1",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-closed"
+}

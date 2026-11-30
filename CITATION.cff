@@ -3,7 +3,7 @@ message: "To cite this result and its reproducible proof materials, use the rele
 title: "An asymptotic expansion for adjacent pair sums in OEIS A390446"
 authors:
   - name: "Crazykimwipe"
-version: "1.0.0"
+version: "1.0.1"
 date-released: 2026-11-30
 repository-code: "https://github.com/Crazykimwipe/adjacent-sums-asymptotics"
-url: "https://github.com/Crazykimwipe/adjacent-sums-asymptotics/releases/tag/v1.0.0"
+url: "https://github.com/Crazykimwipe/adjacent-sums-asymptotics/releases/tag/v1.0.1"
